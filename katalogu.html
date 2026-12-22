@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZARA Redesign | Katalogu</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="kalo-te-permbajtja" href="#permbajtja">Kalo te permbajtja</a>
+
+  <header class="koka">
+    <div class="koka-brenda">
+      <a class="logo" href="index.html">ZARA</a>
+      <nav class="menu" aria-label="Menyja kryesore">
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="katalogu.html" aria-current="page">Katalogu</a></li>
+          <li><a href="kontakti.html">Kontakti</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="permbajtja" class="seksion">
+    <h1>Katalogu i produkteve</h1>
+    <p class="hyrje">Kerkoni produktet sipas emrit, filtroni sipas kategorise dhe shtoni ato qe ju pelqejne ne listen e te preferuarave.</p>
+
+    <section class="kontrollet" aria-label="Kerkimi dhe filtrimi">
+      <div class="fusha">
+        <label for="kerkimi">Kerko sipas emrit</label>
+        <input type="search" id="kerkimi" name="kerkimi" placeholder="p.sh. pallto">
+      </div>
+      <div class="fusha">
+        <label for="kategoria">Kategoria</label>
+        <select id="kategoria" name="kategoria">
+          <option value="te-gjitha">Te gjitha</option>
+          <option value="gra">Gra</option>
+          <option value="burra">Burra</option>
+          <option value="femije">Femije</option>
+        </select>
+      </div>
+      <button type="button" class="buton buton-dyte" id="shfaq-te-gjitha">Shfaq te gjitha</button>
+    </section>
+
+    <p class="numeruesi" id="numri-rezultateve" aria-live="polite"></p>
+    <p class="mesazh-bosh" id="pa-rezultate" hidden>Nuk u gjet asnje produkt. Provoni nje fjale tjeter ose shtypni "Shfaq te gjitha".</p>
+
+    <div class="faqja-katalogut">
+      <section class="kartelat" aria-label="Produktet">
+        <article class="kartela" data-kategoria="gra" data-id="1">
+          <img src="https://images.unsplash.com/photo-1680690395101-1b2a56c0ac21?auto=format&fit=crop&w=600&q=80" alt="Pallto trenckot krem me rrip ne bel">
+          <div class="kartela-trupi">
+            <p class="kartela-kategoria">Gra</p>
+            <h2 class="kartela-titulli">Pallto trenckot me rrip</h2>
+            <p>Trenckot me dy rreshta kopsash, rrip ne bel dhe spaleta.</p>
+            <p class="cmimi">129 €</p>
+            <button type="button" class="buton-preferuar" aria-pressed="false">Shto te te preferuarat</button>
+          </div>
+        </article>
+
+        <article class="kartela" data-kategoria="gra" data-id="2">
+          <img src="https://images.unsplash.com/photo-1602370463198-086436840055?auto=format&fit=crop&w=600&q=80" alt="Xhakete e zeze biker me zinxhir">
+          <div class="kartela-trupi">
+            <p class="kartela-kategoria">Gra</p>
+            <h2 class="kartela-titulli">Xhakete lekure biker</h2>
+            <p>Xhakete me efekt lekure, zinxhir asimetrik dhe xhepa me zinxhir.</p>
+            <p class="cmimi">119 €</p>
+            <button type="button" class="buton-preferuar" aria-pressed="false">Shto te te preferuarat</button>
+          </div>
+        </article>
+
+        <article class="kartela" data-kategoria="gra" data-id="3">
+          <img src="https://images.unsplash.com/photo-1786865573488-220ead0edf93?auto=format&fit=crop&w=600&q=80" alt="Fustan i kuq midi me pika te bardha">
+          <div class="kartela-trupi">
+            <p class="kartela-kategoria">Gra</p>
+            <h2 class="kartela-titulli">Fustan midi me pika</h2>
+            <p>Fustan i lehte me qafe V, menge te shkurtra dhe motiv me pika.</p>
+            <p class="cmimi">55 €</p>
+            <button type="button" class="buton-preferuar" aria-pressed="false">Shto te te preferuarat</button>
+          </div>
+        </article>
+
+        <article class="kartela" data-kategoria="gra" data-id="4">
+          <img src="https://images.unsplash.com/photo-1614179689702-355944cd0918?auto=format&fit=crop&w=600&q=80" alt="Çante e zeze supi me kapak">
+          <div class="kartela-trupi">
+            <p class="kartela-kategoria">Gra</p>
+            <h2 class="kartela-titulli">Çante supi e zeze</h2>
+            <p>Çante me efekt lekure, mbyllje me kapak dhe aksesore argjendi.</p>
+            <p class="cmimi">59 €</p>
+            <button type="button" class="buton-preferuar" aria-pressed="false">Shto te te preferuarat</button>
+          </div>
+        </article>
+
+        <article class="kartela" data-kategoria="burra" data-id="5">
+          <img src="https://images.unsplash.com/photo-1768809248422-b5a82fef6b15?auto=format&fit=crop&w=600&q=80" alt="Burre me kostum te zi me dy rreshta kopsash">
+          <div class="kartela-trupi">
+            <p class="kartela-kategoria">Burra</p>
+            <h2 class="kartela-titulli">Kostum me dy rreshta kopsash</h2>
+            <p>Kostum elegant me jake me maje dhe pantallona te drejta.</p>
+            <p class="cmimi">229 €</p>
+            <button type="button" class="buton-preferuar" aria-pressed="false">Shto te te preferuarat</button>
+          </div>
+        </article>
+
+        <article class="kartela" data-kategoria="burra" data-id="6">
+          <img src="https://images.unsplash.com/photo-1776843370483-4f793bc14739?auto=format&fit=crop&w=600&q=80" alt="Xhakete kafe me efekt kamoshi">
+          <div class="kartela-trupi">
+            <p class="kartela-kategoria">Burra</p>
+            <h2 class="kartela-titulli">Xhakete me efekt kamoshi</h2>
+            <p>Xhakete me jake kemishe, xhepa ne gjoks dhe kopsa me presion.</p>
+            <p class="cmimi">149 €</p>
+            <button type="button" class="buton-preferuar" aria-pressed="false">Shto te te preferuarat</button>
+          </div>
+        </article>
+
+        <article class="kartela" data-kategoria="burra" data-id="7">
+          <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=600&q=80" alt="Kemishe e bardhe Oxford e varur">
+          <div class="kartela-trupi">
+            <p class="kartela-kategoria">Burra</p>
+            <h2 class="kartela-titulli">Kemishe Oxford</h2>
+            <p>Kemishe klasike prej pambuku Oxford me jake me kopsa.</p>
+            <p class="cmimi">39 €</p>
+            <button type="button" class="buton-preferuar" aria-pressed="false">Shto te te preferuarat</button>
+          </div>
+        </article>
+
+        <article class="kartela" data-kategoria="femije" data-id="8">
+          <img src="https://images.unsplash.com/photo-1611003967145-fb3960072424?auto=format&fit=crop&w=600&q=80" alt="Vajze me fustan te verdhe veror">
+          <div class="kartela-trupi">
+            <p class="kartela-kategoria">Femije</p>
+            <h2 class="kartela-titulli">Fustan veror i verdhe</h2>
+            <p>Fustan i lehte prej pambuku me menge te shkurtra.</p>
+            <p class="cmimi">29 €</p>
+            <button type="button" class="buton-preferuar" aria-pressed="false">Shto te te preferuarat</button>
+          </div>
+        </article>
+
+        <article class="kartela" data-kategoria="femije" data-id="9">
+          <img src="https://images.unsplash.com/photo-1627859774205-83c1279a6382?auto=format&fit=crop&w=600&q=80" alt="Femije me bluze blu me menge te shkurtra">
+          <div class="kartela-trupi">
+            <p class="kartela-kategoria">Femije</p>
+            <h2 class="kartela-titulli">Bluze baze per femije</h2>
+            <p>Bluze e perditshme prej pambuku te bute me qafe te rrumbullaket.</p>
+            <p class="cmimi">12 €</p>
+            <button type="button" class="buton-preferuar" aria-pressed="false">Shto te te preferuarat</button>
+          </div>
+        </article>
+      </section>
+
+      <aside class="te-preferuarat" aria-labelledby="titulli-preferuarave">
+        <h2 id="titulli-preferuarave">Te preferuarat (<span id="numri-preferuarave">0</span>)</h2>
+        <p id="lista-bosh">Lista eshte bosh. Shtypni "Shto te te preferuarat" te nje produkt.</p>
+        <ul id="lista-preferuarave"></ul>
+        <p class="totali" id="totali-preferuarave" hidden>Totali: <strong id="shuma-preferuarave">0 €</strong></p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="fundi">
+    <div class="fundi-brenda">
+      <p class="logo">ZARA</p>
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="katalogu.html">Katalogu</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+      </ul>
+      <p class="shenim">Projekt universitar per lenden Programimi ne WWW. Nuk eshte faqja zyrtare e ZARA-s.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

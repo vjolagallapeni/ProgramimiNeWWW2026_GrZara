@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZARA Redesign | Kontakti</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="kalo-te-permbajtja" href="#permbajtja">Kalo te permbajtja</a>
+
+  <header class="koka">
+    <div class="koka-brenda">
+      <a class="logo" href="index.html">ZARA</a>
+      <nav class="menu" aria-label="Menyja kryesore">
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="katalogu.html">Katalogu</a></li>
+          <li><a href="kontakti.html" aria-current="page">Kontakti</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="permbajtja" class="seksion">
+    <h1>Na kontaktoni</h1>
+    <p class="hyrje">Keni pyetje per nje produkt, porosi ose kthim? Plotesoni formularin dhe ju pergjigjemi sa me shpejt.</p>
+
+    <div class="faqja-kontaktit">
+      <section class="kutia" aria-labelledby="titulli-formularit">
+        <h2 id="titulli-formularit">Formulari i kontaktit</h2>
+
+        <form id="formulari" action="#" method="post">
+          <div class="fusha">
+            <label for="emri">Emri dhe mbiemri</label>
+            <input type="text" id="emri" name="emri" autocomplete="name" required>
+            <p class="gabim" id="gabim-emri" aria-live="polite"></p>
+          </div>
+
+          <div class="fusha">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+            <p class="gabim" id="gabim-email" aria-live="polite"></p>
+          </div>
+
+          <div class="fusha">
+            <label for="arsyeja">Arsyeja e kontaktit</label>
+            <select id="arsyeja" name="arsyeja" required>
+              <option value="">Zgjidhni arsyen</option>
+              <option value="produkt">Pyetje per nje produkt</option>
+              <option value="porosi">Porosia ime</option>
+              <option value="kthim">Kthim i nje artikulli</option>
+              <option value="tjeter">Tjeter</option>
+            </select>
+            <p class="gabim" id="gabim-arsyeja" aria-live="polite"></p>
+          </div>
+
+          <div class="fusha">
+            <label for="porosia">Numri i porosise (p.sh. ZR-1234)</label>
+            <input type="text" id="porosia" name="porosia" placeholder="ZR-1234">
+            <p class="gabim" id="gabim-porosia" aria-live="polite"></p>
+          </div>
+
+          <div class="fusha">
+            <label for="mesazhi">Mesazhi</label>
+            <textarea id="mesazhi" name="mesazhi" rows="5" required></textarea>
+            <p class="gabim" id="gabim-mesazhi" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="buton">Dergo mesazhin</button>
+        </form>
+
+        <div class="permbledhja" id="permbledhja" hidden tabindex="-1">
+          <h3>Demonstrim: mesazhi u kontrollua me sukses</h3>
+          <p>Ky eshte vetem demonstrim. Mesazhi nuk u dergua me email dhe nuk u ruajt ne server.</p>
+          <dl id="te-dhenat"></dl>
+        </div>
+      </section>
+
+      <section class="kutia" aria-labelledby="titulli-info">
+        <h2 id="titulli-info">Informacione</h2>
+        <ul class="info-lista">
+          <li><strong>Orari:</strong> E hene - E premte, 09:00 - 18:00</li>
+          <li><strong>Telefoni:</strong> +383 38 000 000</li>
+          <li><strong>Adresa:</strong> Rr. Nena Tereze, Prishtine</li>
+        </ul>
+        <img class="foto-kontakti" src="https://images.unsplash.com/photo-1598532163257-ae3c6b2524b6?auto=format&fit=crop&w=600&q=80" alt="Çante dore kafe prej lekure">
+      </section>
+    </div>
+  </main>
+
+  <footer class="fundi">
+    <div class="fundi-brenda">
+      <p class="logo">ZARA</p>
+      <ul>
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="katalogu.html">Katalogu</a></li>
+        <li><a href="kontakti.html">Kontakti</a></li>
+      </ul>
+      <p class="shenim">Projekt universitar per lenden Programimi ne WWW. Nuk eshte faqja zyrtare e ZARA-s.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
